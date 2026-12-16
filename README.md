@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="frontend/src/assets/brand/logo.png" alt="GetMyContract" width="240" />
+<img src="docs/brand/getmycontract-logo.png" alt="GetMyContract" width="240" />
 
 ### Your voice-first AI procurement teammate for Indian small businesses
 
 **You run your business. We find your deal.**
 
-Built by **DeadCode Labs** for the **Scaler x Wispr Flow Hackathon**
+Built by **DeadCode Labs** for the **Paytm Build for India AI Hackathon - Mumbai Edition**, an 8-hour offline hackathon run with HackBriven, Sarvam, n8n and cognee ([event details](https://devsemble.com/hackathons/paytm-build-for-india-ai-hackathon-mumbai-by-paytm))
 
 <p>
 <img src="https://img.shields.io/badge/Voice-Hindi%20·%20मराठी%20·%20English%20·%20Hinglish-00BAF2?style=for-the-badge" alt="Languages" />
@@ -422,7 +422,7 @@ See [`docs/OPERATIONS.md`](docs/OPERATIONS.md). Integrations that need accounts 
 ---
 
 <div align="center">
-<img src="frontend/src/assets/brand/logo.png" alt="GetMyContract" width="120" />
+<img src="docs/brand/getmycontract-logo.png" alt="GetMyContract" width="120" />
 <br />
 <sub>Screenshots use sample data generated from the project's end-to-end test scenario. No real customer data is shown.</sub>
 </div>
