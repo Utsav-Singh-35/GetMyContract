@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="frontend/src/assets/brand/logo.png" alt="FindMyDeal" width="240" />
+<img src="frontend/src/assets/brand/logo.png" alt="GetMyContract" width="240" />
 
 ### Your voice-first AI procurement teammate for Indian small businesses
 
@@ -25,7 +25,7 @@ Built by **DeadCode Labs** for the **Scaler x Wispr Flow Hackathon**
 
 <br />
 
-<img src="docs/brand/fmd-hero.png" alt="FindMyDeal on a laptop and a phone" width="100%" />
+<img src="docs/brand/fmd-hero.png" alt="GetMyContract on a laptop and a phone" width="100%" />
 
 </div>
 
@@ -36,8 +36,8 @@ Built by **DeadCode Labs** for the **Scaler x Wispr Flow Hackathon**
 You need [Docker](https://docs.docker.com/get-docker/) and nothing else. No account, no keys, no `.env` file.
 
 ```bash
-git clone https://github.com/Jayom5797/FindMyDeal.git
-cd FindMyDeal
+git clone https://github.com/Utsav-Singh-35/GetMyContract.git
+cd GetMyContract
 docker compose up --build
 ```
 
@@ -87,7 +87,7 @@ On a bulk order, a few rupees per piece can wipe out your margin.
 
 ## 💡 The solution
 
-**FindMyDeal (FMD)** does the buying legwork. You say what you need in your own words, and FMD:
+**GetMyContract (GMC)** does the buying legwork. You say what you need in your own words, and GMC:
 
 - 🔎 works out **which specifications matter** and confirms them with you
 - 🏪 **finds dealers** on the map, on the web and in a merchant directory
@@ -96,7 +96,7 @@ On a bulk order, a few rupees per piece can wipe out your margin.
 - 📞 checks that what a dealer **said on the call matches what they wrote**
 - ✍️ closes the deal with an **e-agreement** the dealer accepts by OTP, plus a **UPI link** for the advance
 
-> **You approve every step.** FMD never pays, signs or accepts an order on your behalf.
+> **You approve every step.** GMC never pays, signs or accepts an order on your behalf.
 
 ---
 
@@ -120,14 +120,14 @@ flowchart LR
 | | Step | What happens |
 |:-:|---|---|
 | 🎙️ | **1. Request** | Tap the mic and speak: *"Mujhe 100 safety doors ke liye hinges aur handles bulk mein chahiye."* |
-| 🔎 | **2. Specifications** | FMD researches what defines each item (size, material, type, HSN) and asks only what it can't confirm. Upload an old bill or a photo and it reads the values for you to check. |
+| 🔎 | **2. Specifications** | GMC researches what defines each item (size, material, type, HSN) and asks only what it can't confirm. Upload an old bill or a photo and it reads the values for you to check. |
 | 🏪 | **3. Dealers** | Nearby shops on the map, dealers found on the web (each number links to its source page), the merchant directory, or dealers you know. Each number is checked on WhatsApp. Set your target and walk-away price. |
-| 💬 | **4. Quotes** | With your approval, FMD messages dealers from **your own WhatsApp** and can let the **AI chat** with them. It can also **call** them with an AI voice agent. Replies, photos and PDFs are read automatically. |
+| 💬 | **4. Quotes** | With your approval, GMC messages dealers from **your own WhatsApp** and can let the **AI chat** with them. It can also **call** them with an AI voice agent. Replies, photos and PDFs are read automatically. |
 | ⚖️ | **5. Compare & approve** | Every quote becomes a **total landed cost** (price + freight + GST) and is scored on cost, spec match and delivery. Quotes that don't match your spec are never recommended. |
 | ✍️ | **6. Agreement & payment** | One tap creates the purchase agreement. The dealer accepts it with an OTP on WhatsApp, and you pay the advance with a UPI link that opens in **Paytm** or any UPI app. |
 | 🧾 | **7. Deal record** | Every message, call and file is saved in a tamper-evident record. |
 
-### 🤝 How FMD negotiates for you
+### 🤝 How GMC negotiates for you
 
 The AI talks to dealers; plain code decides every number.
 
@@ -135,22 +135,22 @@ The AI talks to dealers; plain code decides every number.
 sequenceDiagram
     autonumber
     actor Buyer
-    participant FMD as FindMyDeal
+    participant GMC as GetMyContract
     participant Dealer
 
-    Buyer->>FMD: Approve AI chat / call for this dealer
-    FMD->>Dealer: Quote request (says it is an AI assistant)
-    Dealer-->>FMD: "Hinge ₹50 per piece, GST extra..."
-    Note over FMD: AI reads the reply.<br/>Every value must appear word for word.
-    FMD->>Dealer: Missing terms? Asks for them
-    FMD->>Dealer: "Is this your best price?" (once)
-    Dealer-->>FMD: "₹48 kar denge"
-    Note over FMD: Code picks the counter-offer:<br/>your target, then a midpoint.<br/>Never the walk-away price.
-    FMD->>Dealer: "Can you do ₹45 per piece?"
-    Dealer-->>FMD: "₹46 final"
-    FMD-->>Buyer: Written quote ready to compare
-    Buyer->>FMD: Approve deal
-    FMD->>Dealer: e-Agreement link → dealer accepts by OTP
+    Buyer->>GMC: Approve AI chat / call for this dealer
+    GMC->>Dealer: Quote request (says it is an AI assistant)
+    Dealer-->>GMC: "Hinge ₹50 per piece, GST extra..."
+    Note over GMC: AI reads the reply.<br/>Every value must appear word for word.
+    GMC->>Dealer: Missing terms? Asks for them
+    GMC->>Dealer: "Is this your best price?" (once)
+    Dealer-->>GMC: "₹48 kar denge"
+    Note over GMC: Code picks the counter-offer:<br/>your target, then a midpoint.<br/>Never the walk-away price.
+    GMC->>Dealer: "Can you do ₹45 per piece?"
+    Dealer-->>GMC: "₹46 final"
+    GMC-->>Buyer: Written quote ready to compare
+    Buyer->>GMC: Approve deal
+    GMC->>Dealer: e-Agreement link → dealer accepts by OTP
 ```
 
 ---
@@ -196,7 +196,7 @@ One purchase from start to finish: **Jadhav Welding Works, Pune, buying 300 hing
 
 ### ⚖️ 5 · The lowest price isn't always the best deal
 
-Rajkot Steel Fittings is ₹1,534 cheaper, but its hinges are 90 mm instead of 100 mm and its handles are SS 202 instead of SS 304. FMD recommends **Naroda Metal Fittings**, which matches the spec 100%.
+Rajkot Steel Fittings is ₹1,534 cheaper, but its hinges are 90 mm instead of 100 mm and its handles are SS 202 instead of SS 304. GMC recommends **Naroda Metal Fittings**, which matches the spec 100%.
 
 <img src="docs/screenshots/compare.png" alt="Landed cost comparison" width="100%" />
 
@@ -263,7 +263,7 @@ flowchart LR
 | 🧮 **Money maths is plain code** | GST, landed cost, scores, recommendations and counter-offers come from tested code, not from the AI. |
 | 🔒 **Your limits stay private** | The walk-away price is never sent to a dealer, the call agent or a chat message. |
 | 📞 **Said vs. written** | If a dealer's call and written quote disagree, approval is blocked until you decide. |
-| 💸 **FMD never holds money** | The advance goes straight from your UPI app to the dealer's UPI ID. |
+| 💸 **GMC never holds money** | The advance goes straight from your UPI app to the dealer's UPI ID. |
 | 🇮🇳 **Your data stays in India** | Hosted in AWS Mumbai. You can delete any purchase and its data at any time. |
 | 🤖 **Honest AI** | Calls and messages say they come from an AI assistant acting for you. The AI never accepts a deal; you do. |
 
@@ -332,7 +332,7 @@ flowchart TB
 
 <div align="center">
 
-### The team behind FindMyDeal
+### The team behind GetMyContract
 
 **DeadCode Labs**
 
@@ -422,7 +422,7 @@ See [`docs/OPERATIONS.md`](docs/OPERATIONS.md). Integrations that need accounts 
 ---
 
 <div align="center">
-<img src="frontend/src/assets/brand/logo.png" alt="FindMyDeal" width="120" />
+<img src="frontend/src/assets/brand/logo.png" alt="GetMyContract" width="120" />
 <br />
 <sub>Screenshots use sample data generated from the project's end-to-end test scenario. No real customer data is shown.</sub>
 </div>
